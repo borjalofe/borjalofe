@@ -72,9 +72,9 @@ Shared design system for the ISC2 Spain Chapter, built with Astro.
 
 ## Community
 
+- **[ANBAN](https://asociacionbigdata.es/)** — member (Nov 2026–present). Big data and analytics community in Spain.
 - **[Stack & Flow](https://github.com/Stack-and-Flow)** — organizer (Jul 2025–present). Real-world projects, AI in dev workflows, shared learning.
 - **[ISC2 Spain Chapter](https://www.isc2chapter-spain.com/)** — active member (Sep 2024–present). Security community, CPEs, events.
-- **[ANBAN](https://asociacionbigdata.es/)** — member (Nov 2026–present). Big data and analytics community in Spain.
 
 ---
 
