@@ -30,21 +30,35 @@ Self-hosted sovereign lab: Forgejo, Traefik, Nextcloud, Vaultwarden, local LLMs 
 - Forgejo as primary git; CI and mirror strategy as portfolio evidence
 - Local inference and logging as a sandbox for secure AI integration
 
-### * [react-i18n-workshop](https://github.com/borjalofe/react-i18n-workshop)
+### * [dev-mcp](https://github.com/borjalofe/dev-mcp)
 
-Stack & Flow workshop: i18n in Next.js with react-i18next.
+MCP tooling for day-to-day development work, treated as an interface rather than a trick.
 
-- Hands-on path for teams that need i18n without reinventing the wiring each time
-- Part of the Stack&Flow OSS thread (community + reusable tooling)
-- TypeScript-first, aligned with real product constraints
+- Tools where auditability beats cleverness: small surfaces you can read in one sitting
+- Same thread as the rest of the toolset — wire the agent into the workflow, not around it
+- Early stage: scope stays narrow on purpose until the shape is earned
 
-### * [plop-pack-git-commit](https://github.com/borjalofe/plop-pack-git-commit)
+### * [plop-actions-git](https://github.com/borjalofe/plop-actions-git)
 
-Plop pack for repeatable, reviewed git commits.
+PlopJS action pack: stage files, commit, and push to origin from your generators.
 
-- Codegen with gates instead of one-off commit messages
-- Fits the same "lazy toolset" idea: structure beats motivation
-- Small surface, easy to audit — good fit for portfolio signal
+- Codegen that ends in a reviewed commit instead of manual copy-paste
+- Zod-validated configuration, so a bad generator fails loudly instead of half-working
+- TypeScript, focused surface, easy to audit
+
+---
+
+## Community projects
+
+Work built for a community that needs it, not for a demo.
+
+### * [astro-design-system](https://github.com/ISC2-Chapter-Spain/astro-design-system/)
+
+Shared design system for the ISC2 Spain Chapter, built with Astro.
+
+- One consistent UI layer across the chapter's public surface instead of one page at a time
+- Static-first delivery: fast, cheap to host, nothing to babysit between events
+- Community work by nature — the audience is members and volunteers, not a release note
 
 ---
 
@@ -60,6 +74,7 @@ Plop pack for repeatable, reviewed git commits.
 
 - **[Stack & Flow](https://github.com/Stack-and-Flow)** — organizer (Jul 2025–present). Real-world projects, AI in dev workflows, shared learning.
 - **[ISC2 Spain Chapter](https://www.isc2chapter-spain.com/)** — active member (Sep 2024–present). Security community, CPEs, events.
+- **[ANBAN](https://asociacionbigdata.es/)** — member (Nov 2026–present). Big data and analytics community in Spain.
 
 ---
 
@@ -117,6 +132,18 @@ Recent roles, security + AI angle. Titles reflect what I did — not "Product En
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
+**Testing & quality**
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![React Testing Library](https://img.shields.io/badge/React_Testing_Library-E33332?style=flat&logo=testinglibrary&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
+
+**Build & validation**
+
+![Turborepo](https://img.shields.io/badge/Turborepo-FF1E56?style=flat&logo=turborepo&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
+
 **Security & DevSecOps**
 
 ![CSSLP](https://img.shields.io/badge/CSSLP-ISC2-005288?style=flat)
@@ -126,7 +153,9 @@ Recent roles, security + AI angle. Titles reflect what I did — not "Product En
 
 **AI & tooling**
 
-![Anthropic](https://img.shields.io/badge/CCA--F-Anthropic-191919?style=flat)
+![Claude](https://img.shields.io/badge/Claude-Anthropic-191919?style=flat&logo=claude&logoColor=D97757)
+![GPT](https://img.shields.io/badge/GPT-OpenAI-412991?style=flat)
+![NaN.builders](https://img.shields.io/badge/NaN.builders-000000?style=flat)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat)
 ![Plop](https://img.shields.io/badge/PlopJS-596870?style=flat)
 
