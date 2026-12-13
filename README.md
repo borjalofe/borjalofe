@@ -125,3 +125,6 @@ Hexagonal boundaries · monorepos · secure development lifecycle and threat mod
 Valencia, Spain · ES / EN
 
 [borjalofe.com](https://borjalofe.com) · [LinkedIn](https://www.linkedin.com/in/borjalofe) · [work-with-me@borjalofe.com](mailto:work-with-me@borjalofe.com)
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
