@@ -38,7 +38,7 @@ What I can publish is below. The composition stays private, by design.
 
 **[biome-quality](https://github.com/borjalofe/biome-quality)** — The lint concepts Biome does not ship, under stable rule names, with parity to the SonarJS, ESLint and unicorn rules teams already gate on. No build step: the artifact is the manifest plus the rules.
 
-reusable, in progress
+[npm package](https://www.npmjs.com/package/biome-quality) · `npm install --save-dev biome-quality`
 
 ### Where it runs
 
